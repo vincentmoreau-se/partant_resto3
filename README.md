@@ -139,3 +139,9 @@ partant_resto3/
 - Le `JWT_SECRET_KEY` doit être changé avant tout déploiement (variable d'env `JWT_SECRET_KEY`)
 - En production : activer `JWT_ACCESS_TOKEN_EXPIRES` et configurer HTTPS
 - La base SQLite `resto.db` est créée automatiquement au premier lancement
+
+---
+
+## Licence
+
+Distribué sous licence [MIT](LICENSE).
